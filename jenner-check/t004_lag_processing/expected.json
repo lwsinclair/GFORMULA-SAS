@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-05-11T00:00:00Z",
+  "_captured_run_id": "local_1778492256803",
+  "_captured_against": "local-binary",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC IMPORT datafile=input/surv4_MAR_D.csv out=want",
+    "NOTE: Imported 200 rows from input/surv4_MAR_D.csv.",
+    "NOTE: DATA want1",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC PRINT completed: 15 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

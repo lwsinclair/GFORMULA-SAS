@@ -1,0 +1,21 @@
+          After carry-forward: act has no missing, has lower variance           
+
+The COMPARE Procedure
+Comparison of WORK.SAMPLE_BEFORE with WORK.SAMPLE
+Data Set Summary
+Dataset          Created    Observations    Variables
+WORK.SAMPLE_BEFORE                    100           12
+WORK.SAMPLE                          100            4
+Variables Summary
+Number of Variables in Common: 4
+Observation Summary
+Observation       Base    Compare
+First Obs            1          1
+Last Obs           100        100
+Number of Observations in Common: 100
+Number of Observations with Some Compared Variables Unequal: 34
+Values Comparison Summary
+Number of Variables Compared with All Observations Equal: 1
+Number of Variables Compared with Some Observations Unequal: 1
+Variable    Type    N Obs    N Dif    MaxDiff
+act         NUM       100       34      92.00

@@ -1,0 +1,22 @@
+   Distribution across the lag-1 cumulative average bins (knots: 1 20 40 60)    
+
+                                   The FREQ Procedure
+
+act_l1_cat    Frequency    Percent
+-----------------------------------
+0                    40     40.00
+1                     7      7.00
+2                    36     36.00
+3                    14     14.00
+4                     3      3.00
+   Distribution across the lag-2 cumulative average bins (knots: 3 25 45 65)    
+
+                                   The FREQ Procedure
+
+act_l2_cat    Frequency    Percent
+-----------------------------------
+0                    39     39.00
+1                    13     13.00
+2                    37     37.00
+3                     9      9.00
+4                     2      2.00

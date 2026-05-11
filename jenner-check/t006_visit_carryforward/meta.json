@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_visit_carryforward",
+  "source_file": "example1_intvisittype_comp.sas",
+  "source_blob_sha": "5d191f2f002c7c91828bdec80f95526725e371ec",
+  "source_commit": "f1eec00793f142b723fa98f563b9a6dfc1aeda3e",
+  "tier": "real_data",
+  "notes": "The visit-type carry-forward transformation from example1_intvisittype_comp.sas: at times 1 and 3 the patient has no clinical visit, so the exercise reading is carried forward from the previous time point (act = act_l1). Pairs the original %create_sample data generator and the carry-forward data step with a PROC COMPARE that quantifies exactly which observations changed."
+}

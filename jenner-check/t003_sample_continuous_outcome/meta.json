@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_sample_continuous_outcome",
+  "source_file": "example4.sas",
+  "source_blob_sha": "453bd562a36281b50d96eb446e1d9b26d8c8b6ac",
+  "source_commit": "f1eec00793f142b723fa98f563b9a6dfc1aeda3e",
+  "tier": "real_data",
+  "notes": "Continuous-outcome (CONT_E) path of %create_sample from example4.sas, where the outcome is measured only at end of follow-up (t=9). Exercises the continuous-outcome end-of-follow-up scenario, then runs PROC MEANS and PROC FREQ on the resulting cohort. PROC FREQ also produces the time*censlost mosaic plot."
+}

@@ -1,0 +1,117 @@
+          After carry-forward: act has no missing, has lower variance           
+
+                                  The MEANS Procedure                                   
+
+                                Analysis Variable : act                                 
+
+        time              N Obs         N Miss           Mean        Minimum        Maximum
+        -----------------------------------------------------------------------------------
+        0                    21              0     33.7619048      0.0000000     81.0000000
+        1                    19              0     34.3157895      0.0000000     81.0000000
+        2                    19              0     13.7368421      0.0000000     41.0000000
+        3                    17              0     12.9411765      0.0000000     37.0000000
+        4                    12              0     19.9166667      0.0000000     54.0000000
+        5                    12              0     17.2500000      0.0000000     54.0000000
+        -----------------------------------------------------------------------------------
+                               Analysis Variable : act_l1                               
+
+        time              N Obs         N Miss           Mean        Minimum        Maximum
+        -----------------------------------------------------------------------------------
+        0                    21              0     18.3333333      0.0000000     56.0000000
+        1                    19              0     34.3157895      0.0000000     81.0000000
+        2                    19              0     13.6315789      0.0000000     46.0000000
+        3                    17              0     12.9411765      0.0000000     37.0000000
+        4                    12              0     25.8333333      0.0000000     92.0000000
+        5                    12              0     19.9166667      0.0000000     54.0000000
+        -----------------------------------------------------------------------------------
+
+          After carry-forward: act has no missing, has lower variance           
+
+The COMPARE Procedure
+Comparison of WORK.SAMPLE_BEFORE with WORK.SAMPLE
+Data Set Summary
+Dataset          Created    Observations    Variables
+WORK.SAMPLE_BEFORE                    100           12
+WORK.SAMPLE                          100            4
+Variables Summary
+Number of Variables in Common: 4
+Observation Summary
+Observation       Base    Compare
+First Obs            1          1
+Last Obs           100        100
+Number of Observations in Common: 100
+Number of Observations with Some Compared Variables Unequal: 34
+Values Comparison Summary
+Number of Variables Compared with All Observations Equal: 1
+Number of Variables Compared with Some Observations Unequal: 1
+Variable    Type    N Obs    N Dif    MaxDiff
+act         NUM       100       34      92.00
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option LINESIZE changed to 88.
+NOTE: Option PAGESIZE changed to 54.
+NOTE: DATA sample
+
+NOTE: Unlicensed mode - output limited to 100 observations.
+
+NOTE: Wrote sample (100 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.33 seconds
+  cpu   0.33 seconds
+NOTE: DATA sample
+
+
+NOTE: Read 100 rows from sample.
+NOTE: Read 100 rows from sample.
+NOTE: Wrote sample (100 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sample_before
+
+
+NOTE: Read 100 rows from sample.
+NOTE: Read 100 rows from sample.
+NOTE: Wrote sample_before (100 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sample
+
+
+NOTE: Read 100 rows from sample.
+NOTE: Read 100 rows from sample.
+NOTE: Wrote sample (100 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC COMPARE base=sample_before compare=sample
+
+NOTE: PROC COMPARE Summary:
+NOTE:   Base observations:    100
+NOTE:   Compare observations: 100
+NOTE:   Matched observations: 100
+NOTE:     - Equal:            66
+NOTE:     - Unequal:          34
+NOTE:   Base only:            0
+NOTE:   Compare only:         0
+NOTE:   Variables compared:   2
+NOTE:   Variables with differences:
+NOTE:     act: 34 differences
+NOTE: 
+NOTE:   Observation Summary (LISTOBS):
+NOTE:     id=1, time=1: 1 variable(s) differ [act]
+NOTE:     id=3, time=1: 1 variable(s) differ [act]
+NOTE:     id=3, time=3: 1 variable(s) differ [act]
+NOTE:     id=4, time=1: 1 variable(s) differ [act]
+NOTE:     id=4, time=3: 1 variable(s) differ [act]
+NOTE:     id=5, time=1: 1 variable(s) differ [act]
+NOTE:     id=5, time=3: 1 variable(s) differ [act]
+NOTE:     id=6, time=1: 1 variable(s) differ [act]
+NOTE:     id=6, time=3: 1 variable(s) differ [act]
+NOTE:     id=8, time=1: 1 variable(s) differ [act]
+NOTE:     ... (90 more observations)

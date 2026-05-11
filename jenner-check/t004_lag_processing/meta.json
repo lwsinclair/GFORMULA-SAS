@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_lag_processing",
+  "source_file": "example_censor.sas",
+  "source_blob_sha": "3e866fd85357e6b9a5c713457345e962d806d53b",
+  "source_commit": "f1eec00793f142b723fa98f563b9a6dfc1aeda3e",
+  "tier": "real_data",
+  "notes": "The lag/lag2 + first.id pre-processing data step from example_censor.sas, which constructs A_l1, A_l2, L_l1, L_l2 (one- and two-period-back values of treatment and confounder) with explicit handling for the very first observation per subject (no prior history is available, so A_l1=A_l2=A; L_l1=L_l2=0). Uses a 200-row slice of the real surv4_MAR_D.csv data file shipped with the repo."
+}

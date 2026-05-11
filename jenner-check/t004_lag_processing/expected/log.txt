@@ -1,0 +1,59 @@
+                             Lagged A and L values                              
+
+                                  The MEANS Procedure
+
+ Variable         N                   Mean                Minimum                Maximum
+ ----------------------------------------------------------------------------
+ t0             100               3.4700000        0.0000000        9.0000000
+ A              100     0.18580975181300008     -0.031096831     1.0811846432
+ L              100               0.1300000        0.0000000        1.0000000
+ A_l1           100               0.1277853       -0.0310968        1.0111810
+ L_l1           100               0.0600000        0.0000000        1.0000000
+ A_l2           100               0.1213889       -0.0277659        1.0111810
+ L_l2           100               0.0500000        0.0000000        1.0000000
+ ----------------------------------------------------------------------------
+
+                        First 15 rows of lagged dataset                         
+
+            ID  T0             A          A_L1          A_L2  L  L_L1  L_L2
+             1   0  0.1346727982  0.1346727982  0.1346727982  0     0     0
+             1   1  0.0209046446  0.1346727982  0.1346727982  0     0     0
+             1   2  0.1687583149  0.0209046446  0.1346727982  0     0     0
+             1   3  0.0288150092  0.1687583149  0.0209046446  0     0     0
+             1   4  0.1318481333  0.0288150092  0.1687583149  0     0     0
+             2   0  0.0897755849  0.0897755849  0.0897755849  0     0     0
+             2   1  0.1204795133  0.0897755849  0.0897755849  0     0     0
+             3   0  0.0205453355  0.0205453355  0.0205453355  1     0     0
+             3   1  1.0111809718  0.0205453355  0.0205453355  1     1     0
+             3   2  0.0570473212  1.0111809718  0.0205453355  0     1     1
+             3   3  0.0665851761  0.0570473212  1.0111809718  0     0     1
+             3   4  0.1032534461  0.0665851761  0.0570473212  0     0     0
+             3   5  0.1770331456  0.1032534461  0.0665851761  0     0     0
+             3   6  0.0759863566  0.1770331456  0.1032534461  0     0     0
+             3   7  -0.015993343  0.0759863566  0.1770331456  0     0     0
+
+            ... 85 more observations (showing 15 of 100)
+
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option LINESIZE changed to 88.
+NOTE: Option PAGESIZE changed to 54.
+NOTE: PROC IMPORT datafile=input/surv4_MAR_D.csv out=want
+
+NOTE: Imported 200 rows from input/surv4_MAR_D.csv.
+NOTE: DATA want1
+
+
+NOTE: Read 100 rows from want.
+NOTE: Read 100 rows from want.
+NOTE: Wrote want1 (100 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=want1
+
+NOTE: PROC PRINT completed: 15 observations printed, 8 variables

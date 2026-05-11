@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_cumavg_category",
+  "source_file": "example1cumavgcat.sas",
+  "source_blob_sha": "b300604a3a8cd6eef7026251322112b68fc1ae05",
+  "source_commit": "f1eec00793f142b723fa98f563b9a6dfc1aeda3e",
+  "tier": "real_data",
+  "notes": "Reproduces the cov2knots = 1 20 40 60 : 3 25 45 65 categorisation step from example1cumavgcat.sas. The colon-separated knot specification translates into two binning rules (one for lag-1 cumulative average, one for lag-2). Builds on example1's %create_sample data generator, applies the binning, and summarises bin membership with PROC FREQ + PROC MEANS."
+}

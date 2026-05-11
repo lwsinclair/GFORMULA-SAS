@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_censoring_logic",
+  "source_file": "example1.sas",
+  "source_blob_sha": "fccf7389f674de334381212cec3d696132485ded",
+  "source_commit": "f1eec00793f142b723fa98f563b9a6dfc1aeda3e",
+  "tier": "real_data",
+  "notes": "The censoring transformation data step from example1.sas, lifted verbatim — when censlost=1 both dia and dead become missing; when dead=1 dia becomes missing. This is the canonical pattern for handling competing risks plus loss-to-follow-up in g-formula analyses. Pairs the transformation with the original %create_sample data generator and adds a PROC FREQ + PROC MEANS check on the resulting missingness pattern."
+}

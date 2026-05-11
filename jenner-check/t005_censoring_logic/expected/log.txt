@@ -1,0 +1,51 @@
+           Missingness in DIA and DEAD after censoring transformation           
+
+                                                  The MEANS Procedure
+
+                          Variable         N   N Miss          Mean       Minimum       Maximum
+                          ------------------------------------------------------------------------
+                          dia             93        7      0.0215054      0.0000000      1.0000000
+                          dead            98        2      0.0510204      0.0000000      1.0000000
+                          censlost       100        0      0.0200000      0.0000000      1.0000000
+                          ------------------------------------------------------------------------
+
+                    DIA outcome distribution after censoring                    
+
+                                                   The FREQ Procedure
+
+Table of censlost by dia
+
+censlost |           |         0 |         1 |      Total
+---------+-----------+-----------+-----------+-----------
+0        |         5 |        91 |         2 |         98
+---------+-----------+-----------+-----------+-----------
+1        |         2 |         0 |         0 |          2
+---------+-----------+-----------+-----------+-----------
+Total    |         7 |        91 |         2 |        100
+
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA sample
+
+NOTE: Unlicensed mode - output limited to 100 observations.
+
+NOTE: Wrote sample (100 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.36 seconds
+  cpu   0.36 seconds
+NOTE: DATA sample
+
+
+NOTE: Read 100 rows from sample.
+NOTE: Read 100 rows from sample.
+NOTE: Wrote sample (100 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_censlost_dia.spec.json
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,68 @@
+   Distribution across the lag-1 cumulative average bins (knots: 1 20 40 60)    
+
+                                   The FREQ Procedure
+
+act_l1_cat    Frequency    Percent
+-----------------------------------
+0                    40     40.00
+1                     7      7.00
+2                    36     36.00
+3                    14     14.00
+4                     3      3.00
+   Distribution across the lag-2 cumulative average bins (knots: 3 25 45 65)    
+
+                                   The FREQ Procedure
+
+act_l2_cat    Frequency    Percent
+-----------------------------------
+0                    39     39.00
+1                    13     13.00
+2                    37     37.00
+3                     9      9.00
+4                     2      2.00
+                  Numerical summary of binned activity levels                   
+
+                                  The MEANS Procedure                                   
+
+                               Analysis Variable : act_l1                               
+
+        act_l1_cat          N Obs           Mean        Std Dev        Minimum        Maximum
+        -------------------------------------------------------------------------------------
+        0                      40      0.0000000      0.0000000      0.0000000      0.0000000
+        1                       7     17.2857143      1.2535663     15.0000000     19.0000000
+        2                      36     28.7777778      5.5297177     20.0000000     39.0000000
+        3                      14     47.9285714      6.3301997     40.0000000     58.0000000
+        4                       3     79.0000000     14.1067360     64.0000000     92.0000000
+        -------------------------------------------------------------------------------------
+
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option LINESIZE changed to 88.
+NOTE: Option PAGESIZE changed to 54.
+NOTE: DATA sample
+
+NOTE: Unlicensed mode - output limited to 100 observations.
+
+NOTE: Wrote sample (100 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.33 seconds
+  cpu   0.33 seconds
+NOTE: DATA cumavg_binned
+
+
+NOTE: Read 100 rows from sample.
+NOTE: Read 100 rows from sample.
+NOTE: Wrote cumavg_binned (100 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_act_l1_cat.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_act_l2_cat.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

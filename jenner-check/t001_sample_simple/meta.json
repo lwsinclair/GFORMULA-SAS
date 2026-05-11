@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_sample_simple",
+  "source_file": "example1.sas",
+  "source_blob_sha": "fccf7389f674de334381212cec3d696132485ded",
+  "source_commit": "f1eec00793f142b723fa98f563b9a6dfc1aeda3e",
+  "tier": "real_data",
+  "notes": "The %create_sample macro from example1.sas — simulates a longitudinal cohort (id, time, hbp, act, dia, censlost, dead) with arrays + DO loops + RAND, then runs PROC MEANS. Lifted unchanged from upstream; the %gformula call that follows is omitted so this exercises the data generation + descriptive statistics on their own."
+}

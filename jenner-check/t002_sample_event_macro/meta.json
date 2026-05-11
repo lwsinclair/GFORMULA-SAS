@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_sample_event_macro",
+  "source_file": "example2.sas",
+  "source_blob_sha": "1895e1d386a8278abf77ceb58182af5514169f40",
+  "source_commit": "f1eec00793f142b723fa98f563b9a6dfc1aeda3e",
+  "tier": "real_data",
+  "notes": "Parameterized %create_sample(event=...) macro from example2.sas, exercising %if/%then/%else macro logic to switch outcome scenarios (DIA / CONT_E / BIN_E). Runs the DIA branch end-to-end including the post-hoc censoring fixup data step and PROC MEANS. Lifted unchanged; the %gformula call that follows in the original is omitted so this exercises the data prep + macro conditional logic on its own."
+}
